@@ -69,5 +69,4 @@ package versions in `requirements.txt` (Python 3.14, scikit-learn 1.6.1).
 ## Licence and citation
 
 Code: MIT licence (see `LICENSE`). Data: CC BY 4.0, citing the paper and the original DFT study above.
-Citation metadata is in `CITATION.cff`; the archived version of this repository has the DOI
-`10.5281/zenodo.XXXXXXX`.
+Citation metadata is in `CITATION.cff`. An archived copy with a DOI will be deposited in Penn State ScholarSphere.
