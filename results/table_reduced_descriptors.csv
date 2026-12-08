@@ -1,0 +1,9 @@
+Model,Descriptors,LOO R2,LOO MAE,LOFO R2,LOFO MAE
+Random Forest,15 descriptors,0.686,0.195,-0.694,0.493
+Random Forest,12 descriptors,0.685,0.196,-0.763,0.498
+Gradient Boosting,15 descriptors,0.671,0.174,-0.852,0.521
+Gradient Boosting,12 descriptors,0.672,0.176,-0.834,0.516
+Ridge,15 descriptors,0.732,0.161,-1.212,0.592
+Ridge,12 descriptors,0.731,0.167,-1.457,0.633
+GPR,15 descriptors,0.539,0.242,-0.841,0.533
+GPR,12 descriptors,0.479,0.263,-1.025,0.556

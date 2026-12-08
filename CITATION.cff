@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and data for: Interpretable Machine Learning Reveals Descriptor-Property Relationships and Generalization Limits in Hg(II) Adsorption on Ice Surfaces"
+version: 1.0.0
+license: MIT
+type: software
+authors:
+  - family-names: Balachander
+    given-names: Pranav
+    affiliation: "School of Science, Engineering and Technology, Penn State Harrisburg"
+  - family-names: Patel
+    given-names: Om Rajesh
+    affiliation: "School of Science, Engineering and Technology, Penn State Harrisburg"
+  - family-names: Kabir
+    given-names: Md. Faisal
+    affiliation: "School of Science, Engineering and Technology, Penn State Harrisburg"
+  - family-names: Asaduzzaman
+    given-names: Abu
+    affiliation: "School of Science, Engineering and Technology, Penn State Harrisburg"
+keywords:
+  - mercury
+  - ice
+  - adsorption
+  - machine learning
+  - SHAP
+  - Gaussian process regression
+references:
+  - type: article
+    title: "Deposition and Reduction of Oxidized Mercury on the Ice Surface: Quantum-Chemical Study and Implication of Mercury Activities in the Arctic"
+    authors:
+      - family-names: Vogelsong
+        given-names: L.
+      - family-names: Fuentes
+        given-names: J. D.
+      - family-names: Asaduzzaman
+        given-names: A.
+    journal: "J. Phys. Chem. C"
+    year: 2023
+    volume: 127
+    doi: 10.1021/acs.jpcc.2c07879

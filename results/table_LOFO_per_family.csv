@@ -1,0 +1,71 @@
+Target,Model,Held-out family,n,R2,RMSE,MAE,Bias,Spearman_rho
+ΔG,Random Forest,Halides,6,-15.901,1.185,1.137,-1.137,-0.543
+ΔG,Random Forest,Oxyhalides,6,-2.624,0.719,0.691,0.588,0.12
+ΔG,Random Forest,Hydroxides,3,-1.425,0.245,0.212,0.212,1.0
+ΔG,Random Forest,Hydroperoxides,3,-0.465,0.187,0.16,-0.16,1.0
+ΔG,Random Forest,Nitrites,3,0.707,0.082,0.072,-0.072,1.0
+ΔG,Random Forest,Nitrite isomers,6,0.34,0.198,0.167,-0.07,0.717
+ΔG,Random Forest,All (pooled),27,-0.694,0.669,0.493,-0.14,-0.456
+ΔG,Gradient Boosting,Halides,6,-15.755,1.18,1.119,-1.119,-0.543
+ΔG,Gradient Boosting,Oxyhalides,6,-4.079,0.851,0.805,0.73,0.12
+ΔG,Gradient Boosting,Hydroxides,3,-1.79,0.263,0.247,0.247,1.0
+ΔG,Gradient Boosting,Hydroperoxides,3,0.25,0.134,0.132,-0.132,1.0
+ΔG,Gradient Boosting,Nitrites,3,0.296,0.128,0.127,-0.127,1.0
+ΔG,Gradient Boosting,Nitrite isomers,6,0.496,0.173,0.167,-0.034,0.717
+ΔG,Gradient Boosting,All (pooled),27,-0.852,0.699,0.521,-0.096,-0.427
+ΔG,Ridge,Halides,6,-18.602,1.277,1.263,-1.263,0.714
+ΔG,Ridge,Oxyhalides,6,-4.912,0.919,0.856,0.804,0.12
+ΔG,Ridge,Hydroxides,3,-3.202,0.322,0.317,0.317,1.0
+ΔG,Ridge,Hydroperoxides,3,-4.023,0.347,0.343,-0.343,1.0
+ΔG,Ridge,Nitrites,3,0.482,0.11,0.093,-0.093,1.0
+ΔG,Ridge,Nitrite isomers,6,0.387,0.19,0.167,-0.042,0.717
+ΔG,Ridge,All (pooled),27,-1.212,0.764,0.592,-0.125,-0.502
+ΔG,GPR,Halides,6,-13.479,1.097,1.052,-1.052,-0.143
+ΔG,GPR,Oxyhalides,6,-4.919,0.919,0.857,0.804,0.12
+ΔG,GPR,Hydroxides,3,-4.127,0.356,0.336,0.336,0.5
+ΔG,GPR,Hydroperoxides,3,-1.193,0.229,0.205,-0.205,0.5
+ΔG,GPR,Nitrites,3,0.453,0.113,0.099,-0.082,0.5
+ΔG,GPR,Nitrite isomers,6,0.282,0.206,0.167,-0.056,0.717
+ΔG,GPR,All (pooled),27,-0.841,0.697,0.533,-0.062,-0.522
+ΔG,Baseline (train mean),Halides,6,-9.816,0.948,0.903,-0.903,
+ΔG,Baseline (train mean),Oxyhalides,6,-3.151,0.77,0.702,0.671,
+ΔG,Baseline (train mean),Hydroxides,3,-9.483,0.509,0.484,0.484,
+ΔG,Baseline (train mean),Hydroperoxides,3,-0.431,0.185,0.167,0.102,
+ΔG,Baseline (train mean),Nitrites,3,-0.049,0.156,0.132,-0.034,
+ΔG,Baseline (train mean),Nitrite isomers,6,-0.116,0.257,0.211,-0.083,
+ΔG,Baseline (train mean),All (pooled),27,-0.445,0.618,0.491,-0.009,-0.824
+E_ads,Random Forest,Halides,6,-23.936,1.238,1.192,-1.192,-0.543
+E_ads,Random Forest,Oxyhalides,6,-4.7,0.936,0.864,0.834,0.0
+E_ads,Random Forest,Hydroxides,3,0.246,0.113,0.086,0.038,0.5
+E_ads,Random Forest,Hydroperoxides,3,-4.02,0.281,0.274,-0.274,1.0
+E_ads,Random Forest,Nitrites,3,0.854,0.047,0.042,-0.042,1.0
+E_ads,Random Forest,Nitrite isomers,6,0.343,0.181,0.166,-0.025,0.717
+E_ads,Random Forest,All (pooled),27,-1.116,0.744,0.539,-0.116,-0.496
+E_ads,Gradient Boosting,Halides,6,-25.023,1.264,1.205,-1.205,-0.543
+E_ads,Gradient Boosting,Oxyhalides,6,-7.274,1.128,1.036,1.036,0.0
+E_ads,Gradient Boosting,Hydroxides,3,-0.042,0.133,0.096,0.054,0.5
+E_ads,Gradient Boosting,Hydroperoxides,3,-2.749,0.243,0.242,-0.242,1.0
+E_ads,Gradient Boosting,Nitrites,3,0.962,0.024,0.02,-0.019,1.0
+E_ads,Gradient Boosting,Nitrite isomers,6,0.428,0.169,0.166,0.009,0.717
+E_ads,Gradient Boosting,All (pooled),27,-1.498,0.808,0.575,-0.059,-0.513
+E_ads,Ridge,Halides,6,-30.301,1.387,1.375,-1.375,0.714
+E_ads,Ridge,Oxyhalides,6,-6.818,1.096,1.0,1.0,0.0
+E_ads,Ridge,Hydroxides,3,-1.303,0.198,0.19,0.19,0.5
+E_ads,Ridge,Hydroperoxides,3,-14.399,0.493,0.491,-0.491,0.5
+E_ads,Ridge,Nitrites,3,-0.75,0.164,0.155,-0.155,0.5
+E_ads,Ridge,Nitrite isomers,6,0.296,0.187,0.166,-0.001,0.359
+E_ads,Ridge,All (pooled),27,-1.819,0.858,0.657,-0.134,-0.659
+E_ads,GPR,Halides,6,-18.225,1.087,1.04,-1.04,-0.143
+E_ads,GPR,Oxyhalides,6,-6.816,1.096,0.999,0.999,0.0
+E_ads,GPR,Hydroxides,3,-1.844,0.22,0.188,0.188,0.5
+E_ads,GPR,Hydroperoxides,3,-6.826,0.351,0.337,-0.337,0.5
+E_ads,GPR,Nitrites,3,-0.456,0.15,0.131,-0.131,0.5
+E_ads,GPR,Nitrite isomers,6,0.248,0.193,0.166,-0.029,0.717
+E_ads,GPR,All (pooled),27,-1.141,0.748,0.563,-0.047,-0.639
+E_ads,Baseline (train mean),Halides,6,-9.077,0.787,0.747,-0.747,
+E_ads,Baseline (train mean),Oxyhalides,6,-5.334,0.987,0.905,0.905,
+E_ads,Baseline (train mean),Hydroxides,3,-3.734,0.284,0.252,0.252,
+E_ads,Baseline (train mean),Hydroperoxides,3,-1.746,0.208,0.166,-0.166,
+E_ads,Baseline (train mean),Nitrites,3,-1.062,0.178,0.139,-0.128,
+E_ads,Baseline (train mean),Nitrite isomers,6,-0.365,0.261,0.217,-0.135,
+E_ads,Baseline (train mean),All (pooled),27,-0.479,0.622,0.477,0.001,-0.815

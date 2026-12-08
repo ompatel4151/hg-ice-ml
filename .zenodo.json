@@ -1,0 +1,16 @@
+{
+  "title": "Code and data for: Interpretable Machine Learning Reveals Descriptor-Property Relationships and Generalization Limits in Hg(II) Adsorption on Ice Surfaces",
+  "upload_type": "software",
+  "description": "Python notebooks and scripts, DFT dataset (adsorption energy, adsorption free energy and Bader charge on Hg for 27 Hg(II) species on the ice Ih (0001) surface) and molecular descriptors used in the paper. Includes leave-one-out and leave-one-family-out validation, bootstrap SHAP and permutation importance, Gaussian process regression with calibration, and descriptor-only PCA and clustering.",
+  "creators": [
+    {"name": "Balachander, Pranav", "affiliation": "Penn State Harrisburg"},
+    {"name": "Patel, Om Rajesh", "affiliation": "Penn State Harrisburg"},
+    {"name": "Kabir, Md. Faisal", "affiliation": "Penn State Harrisburg"},
+    {"name": "Asaduzzaman, Abu", "affiliation": "Penn State Harrisburg"}
+  ],
+  "license": "MIT",
+  "keywords": ["mercury", "ice", "adsorption", "machine learning", "SHAP", "Gaussian process regression", "DFT"],
+  "related_identifiers": [
+    {"identifier": "10.1021/acs.jpcc.2c07879", "relation": "isDerivedFrom", "scheme": "doi", "resource_type": "publication-article"}
+  ]
+}

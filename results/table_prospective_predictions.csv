@@ -1,0 +1,13 @@
+Candidate,GPR ΔG (eV),GPR 95% ± (eV),RF ΔG (eV),Ridge ΔG (eV),Same descriptors as
+ClHgClO,-2.84,0.68,-2.99,-3.31,ClHgOCl
+ClHgBrO,-3.04,0.54,-2.94,-3.26,"BrHgClO, BrHgOCl, ClHgOBr"
+ClHgIO,-2.77,0.63,-2.98,-3.01,"IHgClO, ClHgOI, IHgOCl"
+IHgClO,-2.77,0.63,-2.98,-3.01,"ClHgIO, ClHgOI, IHgOCl"
+IHgBrO,-2.99,0.54,-3.1,-2.96,"BrHgIO, BrHgOI, IHgOBr"
+IHgIO,-2.61,0.68,-3.01,-2.71,IHgOI
+ClHgOCl,-2.84,0.68,-2.99,-3.31,ClHgClO
+ClHgOBr,-3.04,0.54,-2.94,-3.26,"BrHgClO, BrHgOCl, ClHgBrO"
+ClHgOI,-2.77,0.63,-2.98,-3.01,"ClHgIO, IHgClO, IHgOCl"
+IHgOCl,-2.77,0.63,-2.98,-3.01,"ClHgIO, IHgClO, ClHgOI"
+IHgOBr,-2.99,0.54,-3.1,-2.96,"BrHgIO, BrHgOI, IHgBrO"
+IHgOI,-2.61,0.68,-3.01,-2.71,IHgIO
